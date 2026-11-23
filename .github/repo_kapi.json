@@ -1,0 +1,127 @@
+{
+  "kit_surumu": 2,
+  "kurulu_parcalar": {
+    "K-03": "2026-11-23",
+    "KL-09": "2026-11-23",
+    "KL-12": "2026-11-23",
+    "KL-15": "2026-11-23",
+    "KL-17": "2026-11-23",
+    "KL-18": "2026-11-23",
+    "KL-19": "2026-11-23",
+    "KL-21": "2026-11-23",
+    "S-02": "2026-11-23",
+    "S-03": "2026-11-23",
+    "S-04": "2026-11-23",
+    "KL-22": "uymaz: kurulum betigi yok (atla degil, kosul)",
+    "K-00": "2026-11-23"
+  },
+  "repo": {
+    "ad": "ozel-uzak-masaustu",
+    "sahip": "alexturkey",
+    "kisa_ad": "uzak",
+    "tur": "rehber_ve_betik",
+    "gpu": false,
+    "platform": [
+      "windows-10",
+      "windows-11"
+    ],
+    "ana_dal": "main",
+    "lisans": "MIT"
+  },
+  "betik_dizini": "araclar",
+  "korumali_yollar": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    "araclar/*",
+    "tests/*",
+    ".github/*",
+    ".gitignore",
+    ".gitattributes"
+  ],
+  "izinli_alan_adlari": [],
+  "dil": {
+    "kaynak": "README.md",
+    "ceviri_deseni": "README.{dil}.md",
+    "kademe": {
+      "A": [],
+      "B": [],
+      "C": []
+    },
+    "hukuki_belgeler_ingilizce": true
+  },
+  "kalite_sabitleri": [],
+  "betikler": {
+    "denetim": "araclar/denetim.ps1",
+    "on_kontrol": "araclar/denetim.ps1",
+    "kontrol": "araclar/kontrol.ps1"
+  },
+  "cikis_kodlari": {
+    "denetim.ps1": {
+      "0": "hepsi GECTI",
+      "1": "en az bir kapi KIRMIZI",
+      "3": "girdi/ortam eksik (kok yok)",
+      "6": "bir kapi CALISMADI"
+    }
+  },
+  "yer_tutucular": {
+    "REPO_AD": "ozel-uzak-masaustu",
+    "SAHIP_REPO": "alexturkey/ozel-uzak-masaustu",
+    "REPO_URL": "https://github.com/alexturkey/ozel-uzak-masaustu",
+    "KISA_ACIKLAMA_EN": "A guide and small helper scripts for a private remote desktop between your own Windows computers with Tailscale and RustDesk, set up step by step by your AI agent with your approval. No router port is opened.",
+    "SIK_HATALAR_YOLU": "SORUN_GIDERME.md",
+    "DENETIM_BETIGI": "araclar/denetim.ps1",
+    "ONKONTROL_KOMUTU": "powershell -NoProfile -ExecutionPolicy Bypass -File araclar\\denetim.ps1 -Hizli",
+    "LISANS_ADI": "MIT",
+    "LISANS_NOTU_EN": "Tailscale and RustDesk are third-party products under their own terms (`THIRD_PARTY.md`).",
+    "LISANS_NOTU_TR": "Tailscale ve RustDesk üçüncü taraf ürünlerdir, kendi koşullarındadır (`THIRD_PARTY.md`).",
+    "ORTAM_ORNEGI": "Windows 11 Pro, Tailscale 1.x, RustDesk 1.x",
+    "KALITE_SABITLERI": "no router port opened, remote access only from the Tailscale range 100.64.0.0/10, approval classes in AGENTS.md",
+    "GPU_GEREKSINIMI": "no special hardware",
+    "GPU_GEREKSINIMI_TR": "özel donanım istemez",
+    "GPU_KELIMESI": "second computer",
+    "GPU_KELIMESI_TR": "İkinci bilgisayarınız",
+    "EN_DEGERLI_KATKILAR": "test reports from other Windows setups (edition, Tailscale and RustDesk versions, connection type direct or relay, result; use the Environment test issue form), clearer steps in `REHBER.md`, new rows for `SORUN_GIDERME.md`, typo fixes and measured improvements to the helper scripts.",
+    "TR_DEGERLI_KATKILAR": "başka Windows kurulumlarında test raporu (sürüm, Tailscale ve RustDesk sürümleri, bağlantı türü doğrudan ya da röle, sonuç; Ortam testi formunu kullanın), `REHBER.md`'de daha net adımlar, `SORUN_GIDERME.md`'ye yeni satırlar, yazım düzeltmeleri ve yardımcı betiklerde ölçülmüş iyileştirmeler.",
+    "EN_KABUL_1": "A test report from another Windows setup, with the script output",
+    "TR_KABUL_1": "Başka bir Windows kurulumunda test raporu (betik çıktısıyla)",
+    "AJAN_KURALI_EN": "the agent never opens a router port, never asks for or stores passwords, and asks you before every state-changing step",
+    "AJAN_KURALI_TR": "ajan modemde port açmaz, parola istemez ya da saklamaz ve durumu değiştiren her adımdan önce size sorar",
+    "GUVENLIK_KAPSAMI_EN": "The scripts in `araclar/`, the rules in `AGENTS.md` and the steps in `REHBER.md`, `KOPRU.md` (the agent bridge) and `SORUN_GIDERME.md`: anything in them that could weaken the firewall, expose a port, leak a secret or let text steer an agent into a risky action.",
+    "GUVENLIK_KAPSAMI_TR": "`araclar/` betikleri, `AGENTS.md` kuralları ve `REHBER.md`, `KOPRU.md` (ajan köprüsü), `SORUN_GIDERME.md` adımları: güvenlik duvarını zayıflatabilecek, port açabilecek, sır sızdırabilecek ya da bir metnin ajanı riskli işe yönlendirmesine yol açabilecek her şey.",
+    "KAPSAM_DISI_UCUNCU_TARAF_EN": "Tailscale, RustDesk and Windows themselves (report to their own projects or to Microsoft).",
+    "KAPSAM_DISI_UCUNCU_TARAF_TR": "Tailscale, RustDesk ve Windows'un kendisi (kendi projelerine ya da Microsoft'a bildirin).",
+    "TASARIM_NOTLARI_EN": "Helper scripts change nothing by default (dry run); changing ones need `-Uygula` and, for the firewall, administrator PowerShell started by you. They open no network port, download nothing and never make themselves administrator.",
+    "TASARIM_NOTLARI_TR": "Yardımcı betikler varsayılan olarak hiçbir şeyi değiştirmez (kuru çalışma); değiştirenler `-Uygula` ister, güvenlik duvarı için sizin başlattığınız yönetici PowerShell ister. Ağ portu açmaz, bir şey indirmez, kendini yönetici yapmaz.",
+    "AG_ADRESLERI_TABLOSU": [
+      "| Host | What | Which script, when |",
+      "|---|---|---|",
+      "| none | the scripts in this repository make no network request of their own | `araclar/*.ps1` |"
+    ],
+    "AG_ADRESLERI_TABLOSU_TR": [
+      "| Adres | Ne | Hangi betik, ne zaman |",
+      "|---|---|---|",
+      "| yok | bu depodaki betikler kendi başlarına ağ isteği yapmaz | `araclar/*.ps1` |"
+    ],
+    "AG_TARAMA_KOMUTU": "Select-String -Path araclar\\*.ps1 -Pattern 'Invoke-WebRequest|Invoke-RestMethod|curl|wget|WebClient|TcpClient|UdpClient|HttpClient'",
+    "GIZLILIK_EK_YAPMAZ_EN": "The scripts call the local `tailscale` command (for example `tailscale status`) and Windows tools; Tailscale and RustDesk have their own networking and privacy terms, which are not part of this repository.",
+    "GIZLILIK_EK_YAPMAZ_TR": "Betikler yerel `tailscale` komutunu (ör. `tailscale status`) ve Windows araçlarını çağırır; Tailscale ve RustDesk'in kendi ağ ve gizlilik koşulları vardır, bu deponun parçası değildir.",
+    "YEREL_VERI_EN": "The agent notebook `DURUM.md` and `BAGLANTI_KARTI.md` in your copy of the folder (never passwords), firewall backups and logs of the safety-net script, and the agent bridge data under `%LOCALAPPDATA%\\dogrudan-uzak-masaustu\\`.",
+    "YEREL_VERI_TR": "Klasör kopyanızdaki ajan defteri `DURUM.md` ve `BAGLANTI_KARTI.md` (parola asla), güvenlik ağı betiğinin duvar yedekleri ve günlükleri ve `%LOCALAPPDATA%\\dogrudan-uzak-masaustu\\` altındaki ajan köprüsü verisi.",
+    "DIS_NOTLAR_EN": "Tailscale and RustDesk collect and process data under their own policies, not this one.",
+    "DIS_NOTLAR_TR": "Tailscale ve RustDesk veriyi kendi politikalarına göre işler, bu metne göre değil.",
+    "DESTEK_DISI_EN": "your router or provider, Windows licensing, third-party remote desktop products other than the two in the guide, and any change that weakens the safety rules (opening a router port, turning the firewall off) even if it would be faster.",
+    "DESTEK_DISI_TR": "modeminiz ya da servis sağlayıcınız, Windows lisansı, rehberdeki ikisi dışındaki uzak masaüstü ürünleri ve güvenlik kurallarını zayıflatan her değişiklik (modemde port açmak, duvarı kapatmak), daha hızlı olsa bile.",
+    "CHECKOUT_SHA": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+    "SETUP_PYTHON_SHA": "TODO: Python yok, kullanilmaz"
+  },
+  "atla": {
+    "K-02": "Ekran karti yok; ortam testi formu ortam-testi.yml olarak ayri kuruldu (gpu=false oldugu icin kosul UYMAZ)",
+    "KL-01": "Python yok; esdegeri araclar/denetim.ps1 (bidi, sifir genislik, NUL/ESC) + tests/test_denetim.ps1",
+    "KL-03": "Python yok; esdegeri araclar/denetim.ps1 -Hizli (cikis 0/1/3/6, tek SONUC satiri) + tests/test_denetim.ps1",
+    "KL-04": "Python yok; kisisel yol ve ozel e-posta taramasi araclar/denetim.ps1 icinde (UTF-16 bayt taramasi ve yama Date: yok: yama paketi degil)",
+    "KL-06": "Ertelendi 2026-11-23: PR kapisi icin korumali yol listesi repo_kapi.json'da, kapi betigi yok; tek bakimci ve depoda henuz dis PR yok. Ilk dis PR gelince ya da CODEOWNERS/dal korumasi (ayar, onay ister) acilinca kurulur.",
+    "KL-20": "Repo DISI parca (proje klasoru docs/github/repolar/ozel-uzak-masaustu/taslaklar/): ana oturum/topluluk sahibi; bu bakim turu yalniz repoya yazar",
+    "KL-22": "Kurulum betigi yok: rehber ajanin onayli adimlariyla Tailscale/RustDesk kurar, kendi indiricimiz ve onbellegimiz yok; koşul zaten UYMAZ"
+  }
+}

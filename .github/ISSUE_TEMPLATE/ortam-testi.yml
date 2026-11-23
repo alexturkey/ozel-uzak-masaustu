@@ -1,0 +1,39 @@
+name: Environment test / Ortam testi
+description: Report a run on your Windows setup (it helps us more than you think)
+labels: ["test-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project was developed on a small number of setups; every other setup you try is valuable. Run `araclar\kontrol.ps1` (it only reads) and paste its output.
+        Proje az sayıda kurulumda geliştirildi; denediğiniz her başka kurulum değerlidir. `araclar\kontrol.ps1` (yalnız okur) çalıştırıp çıktısını yapıştırın.
+  - type: input
+    id: ortam
+    attributes:
+      label: "Windows edition (Home/Pro), Windows build, Tailscale and RustDesk versions / Windows sürümü, sürüm numarası, Tailscale ve RustDesk sürümleri"
+    validations:
+      required: true
+  - type: dropdown
+    id: baglanti
+    attributes:
+      label: "Connection type from araclar\baglanti_kanit.ps1 / Bağlantı türü"
+      options:
+        - "direct / doğrudan"
+        - "relay / röle"
+        - "not tested / denenmedi"
+    validations:
+      required: true
+  - type: dropdown
+    id: sonuc
+    attributes:
+      label: "Result / Sonuç"
+      options:
+        - "worked / çalıştı"
+        - "partly / kısmen"
+        - "failed / olmadı"
+    validations:
+      required: true
+  - type: textarea
+    id: not
+    attributes:
+      label: "Output and notes / Çıktı ve notlar (label each claim: [measured] [read] [guess]; no personal paths, no passwords)"

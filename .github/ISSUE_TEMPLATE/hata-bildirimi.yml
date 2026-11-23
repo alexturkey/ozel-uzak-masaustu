@@ -1,0 +1,36 @@
+name: Bug report / Hata bildirimi
+description: A step or a script failed, or the guide did not match what you saw
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Security problem? Do not post it here: see `SECURITY.md`. Read `SORUN_GIDERME.md` first (what you see / what to do).
+        Güvenlik sorunu buraya yazılmaz: `SECURITY.md`. Önce `SORUN_GIDERME.md`'ye bakın.
+        Do not paste passwords, keys, Tailscale login codes or screenshots of them. / Parola, anahtar, Tailscale giriş kodu ya da bunların ekran görüntüsünü yapıştırmayın.
+  - type: input
+    id: ortam
+    attributes:
+      label: "Windows edition and versions / Windows sürümü ve sürümler"
+      placeholder: "Windows 11 Pro, Tailscale 1.x, RustDesk 1.x"
+    validations:
+      required: true
+  - type: input
+    id: adim
+    attributes:
+      label: "Which REHBER.md step or script / Hangi REHBER.md adımı ya da betik"
+      placeholder: "araclar\kontrol.ps1, Adım 2"
+    validations:
+      required: true
+  - type: textarea
+    id: cikti
+    attributes:
+      label: "Output of the script or the exact error text / Betik çıktısı ya da tam hata metni (kişisel yol yok / no personal paths)"
+    validations:
+      required: true
+  - type: textarea
+    id: beklenen
+    attributes:
+      label: "Expected vs what happened / Beklenen ve olan (label: [measured] [read] [guess])"
+    validations:
+      required: true
