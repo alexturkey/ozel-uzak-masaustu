@@ -345,7 +345,7 @@ Köprü, iki bilgisayardaki ajanların birbirine kısa yazılı mesaj ve dosya g
 
 **6a. Hesapta Send Files'ı aç (senin işin, bir kez, hesap başına).** Ajan sana bağlantıyı verir: Tailscale yönetim sayfası (login.tailscale.com) > Settings > General > "Send Files". Taildrop şu an alpha (deneme aşaması); açmak hesap ayarı olduğu için sen yaparsın. Açınca ajana bir şey yazma: bekçi eşi kendisi yeniden arar ve bulur.
 
-**6b. İzin.** Bu depo `.claude/settings.json` ile gelir. Claude Code klasörü ilk açtığında çıkan "bu klasöre güveniyor musun" penceresi izin kurallarını listeler; pencerede yalnız `araclar\kopru_*.ps1` (kesif, gonder, bekle, durum) kuralları ve bu betikleri düzenlemek için "sor" kuralı görmelisin, başka satır varsa "hayır" de. Güvenmezsen kurallar hiç uygulanmaz (ölçtük). Claude Code bir köprü betiği için onay sorarsa, komut `araclar\kopru_*.ps1` ise "evet" de. Windows'ta PowerShell aracıyla kural ölçümümüzde tutmadı, bu yüzden betik ve komut biçimi başına birer kez soru gelebilir (kaç kez geleceği ölçülmedi). `--dangerously-skip-permissions` kullanma. Listede olmayan bir şeye ihtiyaç olursa ajan durur ve sana tek satır yazar.
+**6b. İzin.** Bu depo izin dosyasını takip etmez (kural: ajan izin dosyaları depoya girmez); dar izin örneği `docs/claude_settings.ornek.json` içinde durur. İstersen sen onu `.claude/settings.json` olarak kopyalarsın (ajan kendi iznini kendisi yazmaz). Claude Code klasörü ilk açtığında çıkan "bu klasöre güveniyor musun" penceresi izin kurallarını listeler; pencerede yalnız `araclar\kopru_*.ps1` (kesif, gonder, bekle, durum) kuralları ve bu betikleri düzenlemek için "sor" kuralı görmelisin, başka satır varsa "hayır" de. Güvenmezsen kurallar hiç uygulanmaz (ölçtük). Claude Code bir köprü betiği için onay sorarsa, komut `araclar\kopru_*.ps1` ise "evet" de. Windows'ta PowerShell aracıyla kural ölçümümüzde tutmadı, bu yüzden betik ve komut biçimi başına birer kez soru gelebilir (kaç kez geleceği ölçülmedi). `--dangerously-skip-permissions` kullanma. Listede olmayan bir şeye ihtiyaç olursa ajan durur ve sana tek satır yazar.
 
 **6c. Ajan yürütür, sen izlersin.**
 1. Keşif: `P araclar\kopru_kesif.ps1` (yalnız okur). Çıkış 0 tek eş; 2 eş yok (nedeni yazılır); 3 eş kapalı; 5 birden çok aday.
@@ -362,7 +362,7 @@ Bir taraf kanıtı tamamlayamadıysa kapanış yazılmaz; ajan yalnız o adımı
 
 - **Kanıt:** iki bilgisayarda da `merhaba-tamam` var, ping yolu yazılı, 10 MB sha eşleşti, `P araclar\kopru_durum.ps1` iki tarafta da `SONUC: köprü hazır` diyor.
 - **Durdurmak:** `P araclar\kopru_gonder.ps1 -Dur` ya da yerel `DUR` dosyası; yeniden başlatma senin sözünle.
-- **Geri al:** `.claude/settings.json` izinlerini silmek ya da güveni geri almak yeterli; köprü verisi `%LOCALAPPDATA%\dogrudan-uzak-masaustu\kopru\` altındadır, klasörü silince temiz.
+- **Geri al:** kopyaladığın `.claude/settings.json` izinlerini silmek ya da güveni geri almak yeterli; köprü verisi `%LOCALAPPDATA%\dogrudan-uzak-masaustu\kopru\` altındadır, klasörü silince temiz.
 - **DURUM satırı:** `| <saat> | 6 Kopru | bitti | eş=<dns etiketi>, ping=<doğrudan/röle ms>, 10MB sha=tamam, kopru_durum=hazır | izinler + kopru\ klasörü silinir | yok |`
 
 ---

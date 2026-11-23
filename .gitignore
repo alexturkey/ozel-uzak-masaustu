@@ -1,2 +1,6 @@
 # Kopru yerel verisi depoya girmez (asil yeri %LOCALAPPDATA%; bu satir yalniz guvence)
 kopru/
+
+# Ajan izin dosyalari depoya girmez (her kullanici kendi izin listesini kendisi kurar; ornek: docs/claude_settings.ornek.json)
+.claude/settings*.json
+.mcp.json

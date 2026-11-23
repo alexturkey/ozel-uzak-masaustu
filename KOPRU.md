@@ -104,7 +104,7 @@ Taşıma güvenlidir, içerik güvenilmez; önlemler buna göre.
 - **Tarayıcıyla inen dosya elenir** (Zone.Identifier; ölçüldü: Taildrop ile gelen 3 dosyada yok, tarayıcıyla inen 5 dosyanın 5'inde var; küçük bir örnek): İndirilenler klasörü hem Taildrop hem tarayıcı için ortaktır. Bekçi `ATLANDI (tarayıcıyla inmiş...)` derse ve bu eşten beklenen bir mesajsa kullanıcıya sor; kullanıcı onaylarsa dosya elle `Unblock-File` ile açılabilir.
 - **Ek dosya çalıştırılmaz.** Yalnız alınır, sha256'sı doğrulanır, `gelen\ek\` altına konur.
 - **Mesaja parola, anahtar, ekran görüntüsü ya da kişisel dosya içeriği konmaz.**
-- **İzin listesi dar:** depodaki `.claude/settings.json` yalnız dört köprü betiğinin tam komut biçimine izin verir; bu betikleri Edit/Write araçlarıyla düzenlemek `ask` altındadır. `ask` yalnız o araçları kapsar, kabuk komutuyla dosya değiştirmeyi engellemez; asıl koruma, ajanın beklenmedik komutunda Claude Code'un sorduğu onaydır ve sen onu okuyarak verirsin. Kural komut metnine bağlıdır ve argümanı kısıtlamak kırılgandır (K65); bu yüzden kısıtlar betiğin içindedir (ek adı, boyut, yol, tavan). `--dangerously-skip-permissions` önerilmez: bütün izin kurallarını kapatır, enjekte bir mesaj doğrudan komuta dönüşür.
+- **İzin listesi dar:** kopyalayacağın örnek (`docs/claude_settings.ornek.json`, depo izin dosyasını takip etmez; sen `.claude/settings.json` olarak koyarsın) yalnız dört köprü betiğinin tam komut biçimine izin verir; bu betikleri Edit/Write araçlarıyla düzenlemek `ask` altındadır. `ask` yalnız o araçları kapsar, kabuk komutuyla dosya değiştirmeyi engellemez; asıl koruma, ajanın beklenmedik komutunda Claude Code'un sorduğu onaydır ve sen onu okuyarak verirsin. Kural komut metnine bağlıdır ve argümanı kısıtlamak kırılgandır (K65); bu yüzden kısıtlar betiğin içindedir (ek adı, boyut, yol, tavan). `--dangerously-skip-permissions` önerilmez: bütün izin kurallarını kapatır, enjekte bir mesaj doğrudan komuta dönüşür.
 - İzin kuralları Claude Code'un "çalışma alanına güveniyor musun" penceresinde listelenir; pencereyi kabul etmeden yürürlüğe girmez (K65; başsız kipte ölçtük: uyarı "this workspace has not been trusted"). Kural tutmazsa da Claude Code'un kendi onay sorusu aynı korumayı sağlar.
 
 ## Aç / kapat (seçenek)
@@ -141,5 +141,5 @@ Tailscale ve RustDesk Windows servisi olarak sürekli çalışır; köprü de aj
 
 ## Sıfırlama ve kaldırma
 - Köprü klasörünü silmek her şeyi sıfırlar (eş kaydı, defter, ayar, gelen ve giden mesajlar, test dosyaları): `%LOCALAPPDATA%\dogrudan-uzak-masaustu\kopru\`. Sonra `kopru_kesif.ps1` ve `-Merhaba` ile yeniden tanışılır. Mesaj numarası 999'u geçerse de bu gerekir.
-- Köprüyü tamamen kaldırmak: `DUR` koy, bu klasörü sil, istersen depodaki `.claude/settings.json` izinlerini kaldır.
+- Köprüyü tamamen kaldırmak: `DUR` koy, bu klasörü sil, istersen kopyaladığın `.claude/settings.json` izinlerini kaldır.
 - Bu klasör repo dışındadır; mesajlar git'e girmez.
