@@ -1,0 +1,20 @@
+# ozel-uzak-masaustu
+
+> A guide and small PowerShell helper scripts for a private remote desktop between your own Windows computers with Tailscale (and RustDesk on Windows Home), set up step by step by your AI agent with your approval. No router port is opened. The repository contains no secrets, no binaries and no telemetry.
+
+Rules that never change: no router port; remote access only from the Tailscale range 100.64.0.0/10; no password or key in chat, files or git; the agent asks before every state-changing step; no personal paths, e-mail addresses or tokens in anything you write (use `<ROOT>`).
+
+## Start here
+- [AGENTS_HIZLI.md](https://github.com/alexturkey/ozel-uzak-masaustu/blob/main/AGENTS_HIZLI.md): 12-step decision tree and exit code to action table (English and Turkish)
+- [AGENTS.md](https://github.com/alexturkey/ozel-uzak-masaustu/blob/main/AGENTS.md): full rules, approval classes, evidence rules (single source of truth)
+- [REHBER.md](https://github.com/alexturkey/ozel-uzak-masaustu/blob/main/REHBER.md): the step by step guide (Step 0 to 6)
+- [README.md](https://github.com/alexturkey/ozel-uzak-masaustu/blob/main/README.md): overview and quick start
+
+## When something fails
+- [SORUN_GIDERME.md](https://github.com/alexturkey/ozel-uzak-masaustu/blob/main/SORUN_GIDERME.md): common failures: what you see / what to do
+- [KAYNAKLAR.md](https://github.com/alexturkey/ozel-uzak-masaustu/blob/main/KAYNAKLAR.md): quotes from the official documents behind each claim
+
+## Safety, privacy, contributing
+- [SECURITY.md](https://github.com/alexturkey/ozel-uzak-masaustu/blob/main/SECURITY.md): private reporting, what counts as a vulnerability
+- [PRIVACY.md](https://github.com/alexturkey/ozel-uzak-masaustu/blob/main/PRIVACY.md): no telemetry, no network requests by our scripts
+- [CONTRIBUTING.md](https://github.com/alexturkey/ozel-uzak-masaustu/blob/main/CONTRIBUTING.md): how to contribute
