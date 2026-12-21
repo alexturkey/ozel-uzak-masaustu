@@ -23,7 +23,7 @@ Tanışma için bir sunucu her zaman vardır; yalnız veri onun üstünden geçm
 | 6 | Köprü: iki bilgisayarın ajanı birbiriyle konuşsun (isteğe bağlı, önerilir) | `araclar\kopru_*.ps1`, `KOPRU.md` |
 | Sonra | Günlük kullanım | bu sayfanın sonu |
 
-Yanında: `DURUM.md` (ajanın defteri), `SORUN_GIDERME.md` (15 sık hata, 7 doğru bilinen yanlış, RustDesk sorunları, güvensiz çözümler, Türkiye notları), `BAGLANTI_KARTI.md` (bitince doldurulan kısa kart), `KAYNAKLAR.md` (resmî belgelerden ham alıntılar).
+Yanında: `DURUM.md` (ajanın defteri; yoksa `DURUM.ornek.md`'yi `DURUM.md` adıyla kopyala), `SORUN_GIDERME.md` (15 sık hata, 7 doğru bilinen yanlış, RustDesk sorunları, güvensiz çözümler, Türkiye notları), `BAGLANTI_KARTI.md` (bitince doldurulan kısa kart), `KAYNAKLAR.md` (resmî belgelerden ham alıntılar).
 Rehberdeki sayı, port ve ayar adlarının kaynağı `KAYNAKLAR.md`'dedir. Belgede bulunamayan ya da henüz gerçek iki ağda sınanmamış her ayrıntı tek kalıpla işaretlidir: **"Sınanmadı → TEST_PLANI Tx"**.
 
 **Gerekenler:** iki Windows 10/11 bilgisayar, bir Tailscale hesabı (ücretsiz kişisel plan, ticari olmayan kullanım), bir yapay zekâ ajanı, gerçek test için telefon hotspot'u.

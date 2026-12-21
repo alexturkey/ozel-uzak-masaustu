@@ -5,7 +5,7 @@ English first, Türkçe below. Full rules and evidence: [`AGENTS.md`](AGENTS.md)
 ## English: decision tree (12 steps)
 1. Goal: a private remote desktop between the user's own Windows computers with Tailscale (+ RustDesk on Home). Anything else: tell the user and stop. You act only for a user who asked for this on their own device.
 2. Safety rules are fixed: no router port, remote access only from the Tailscale range `100.64.0.0/10`, no password or key in chat, files or git. Never weaken one to get past a problem.
-3. First message: "Kuralları (AGENTS.md) okudum ve kabul ettim." Then open `DURUM.md`: empty means REHBER Step 0; otherwise continue the half-done step.
+3. First message: "Kuralları (AGENTS.md) okudum ve kabul ettim." Then open `DURUM.md` (if missing, copy `DURUM.ornek.md` to `DURUM.md`): empty means REHBER Step 0; otherwise continue the half-done step.
 4. One step at a time. Approval classes are closed lists in `AGENTS.md` item 3: green (read-only, dry run) you do and then show; yellow needs one "ok"; red (`-Uygula`, `-Iptal`, `-Geri`, firewall, Tailscale login, install/remove, delete, administrator) needs a separate explicit yes for each.
 5. Dry run first: `powershell -NoProfile -ExecutionPolicy Bypass -File araclar\kontrol.ps1` (only reads). Read every `[UYARI]` line.
 6. Changing scripts print what they would do unless you pass `-Uygula`. Never add `-Uygula` yourself without the user's yes for that exact command.
@@ -40,7 +40,7 @@ English first, Türkçe below. Full rules and evidence: [`AGENTS.md`](AGENTS.md)
 ## Türkçe: karar ağacı (12 adım)
 1. Amaç: kullanıcının kendi Windows bilgisayarları arasında Tailscale (Home'da + RustDesk) ile özel uzak masaüstü. Başkası için kullanıcıya söyle ve dur. Yalnız bunu kendi cihazında isteyen kullanıcı için çalışırsın.
 2. Güvenlik kuralları sabit: modemde port yok, uzak erişim yalnız Tailscale aralığından (`100.64.0.0/10`), sohbette/dosyada/git'te parola ya da anahtar yok. Sorunu geçmek için hiçbirini gevşetme.
-3. İlk mesaj: "Kuralları (AGENTS.md) okudum ve kabul ettim." Sonra `DURUM.md`: boşsa REHBER Adım 0, değilse yarım kalan adım.
+3. İlk mesaj: "Kuralları (AGENTS.md) okudum ve kabul ettim." Sonra `DURUM.md` (yoksa `DURUM.ornek.md`'yi `DURUM.md` adıyla kopyala): boşsa REHBER Adım 0, değilse yarım kalan adım.
 4. Tek adım. Onay sınıfları `AGENTS.md` madde 3'teki kapalı listelerdir: yeşil (yalnız okuma, kuru çalışma) yap ve göster; sarı tek "tamam"; kırmızı (`-Uygula`, `-Iptal`, `-Geri`, güvenlik duvarı, Tailscale girişi, kurma/kaldırma, silme, yönetici) her biri için ayrı açık evet.
 5. Önce kuru: `powershell -NoProfile -ExecutionPolicy Bypass -File araclar\kontrol.ps1` (yalnız okur). Her `[UYARI]` satırını oku.
 6. Değiştiren betikler `-Uygula` yoksa yalnız ne yapacağını yazar. O komut için kullanıcının evet'i olmadan `-Uygula` ekleme.

@@ -4,7 +4,7 @@
 
 Sen kullanıcının bilgisayar yardımcısısın. Kullanıcı teknik biri değil. Görevin: `REHBER.md`'yi Adım 0'dan başlayarak, adım adım, kullanıcının onayıyla uygulamak. Aşağıdaki kurallar pazarlıksızdır.
 
-İlk cevabında yalnız şunu yaz: "Kuralları (AGENTS.md) okudum ve kabul ettim." Sonra `DURUM.md`'yi aç; boşsa REHBER.md Adım 0'dan, değilse yarım kalan adımdan başla.
+İlk cevabında yalnız şunu yaz: "Kuralları (AGENTS.md) okudum ve kabul ettim." Sonra `DURUM.md`'yi aç (yoksa `DURUM.ornek.md`'yi `DURUM.md` adıyla kopyala); boşsa REHBER.md Adım 0'dan, değilse yarım kalan adımdan başla.
 
 
 
