@@ -2,7 +2,7 @@
 #  - trigger is pull_request (and push to main); never the "_target" variant: that one runs untrusted code with secrets
 #  - permissions: contents: read only; no secrets
 #  - every third-party action is pinned to a full commit SHA (a tag can be moved); Dependabot keeps the SHA current
-#  - REPORT MODE for the first two weeks (continue-on-error): the check reports but does not block; remove that line after
+#  - ENFORCED (report mode ended 2026-12-22, after clean runs): a failing check fails the run
 name: denetim
 
 on:
@@ -25,11 +25,10 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Quick checks (report mode)
-        continue-on-error: true
+      - name: Quick checks
         shell: powershell
         run: powershell -NoProfile -ExecutionPolicy Bypass -File araclar\denetim.ps1 -Hizli
-      - name: Tests of the quick check (report mode)
-        continue-on-error: true
+      - name: Tests of the quick check
+        if: ${{ !cancelled() }}
         shell: powershell
         run: powershell -NoProfile -ExecutionPolicy Bypass -File tests\test_denetim.ps1
