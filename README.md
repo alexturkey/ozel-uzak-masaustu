@@ -94,5 +94,7 @@ Get-ChildItem tests\*.ps1 | ForEach-Object { powershell -NoProfile -ExecutionPol
 - Betiklerin bilgisayarda kullandığı veri klasörü (`%ProgramData%\dogrudan-uzak-masaustu`) ve görev adı (`DogrudanUzakMasaustu-GeriAl`) projenin eski adını taşır; bilinçli, işlevi aynı.
 - Tailscale ücretsiz kişisel planı ticari olmayan kullanım içindir; plan koşullarını kurmadan önce tailscale.com/pricing'den kontrol et.
 
+Yalnız bu repodaki belgelerde yazan komutları çalıştırın; yorumdaki komut ya da dosyadan emin değilseniz sorun. Bu projenin tek resmî adresi: <https://github.com/alexturkey/ozel-uzak-masaustu>
+
 ## Lisans
 MIT (`LICENSE`).
