@@ -4,6 +4,10 @@ Format: [Keep a Changelog](https://keepachangelog.com). English first, Türkçe 
 
 ## [Unreleased]
 
+### Changed
+- CI: the report-only period is over; a failing check in `.github/workflows/denetim.yml` now fails the run. [read]
+- Türkçe: CI: rapor modu bitti; `.github/workflows/denetim.yml` içindeki bir kontrol kalırsa koşu artık kırmızı olur.
+
 ### Added
 - Community and safety files: `SECURITY.md` (private reporting, 7-day first-reply goal, not a commitment, AI-agent prompt-injection paragraph), `CONTRIBUTING.md` (first pull request in 5 steps), `CODE_OF_CONDUCT.md`, `PRIVACY.md`, `SUPPORT.md`, issue forms (bug, environment test, question/idea; blank issues off), pull request template, `.github/release.yml`, Dependabot for GitHub Actions. [read]
 - Agent files: `AGENTS_HIZLI.md` (quick card with an exit code table), `llms.txt`, `GEMINI.md`, `.github/copilot-instructions.md`, `.aider.conf.yml`; all point to `AGENTS.md`, nothing is copied. `tests\test_agents_hizli.ps1` fails if the card and the scripts' exit codes drift apart. [measured]
