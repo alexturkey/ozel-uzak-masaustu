@@ -4,3 +4,6 @@ kopru/
 # Ajan izin dosyalari depoya girmez (her kullanici kendi izin listesini kendisi kurar; ornek: docs/claude_settings.ornek.json)
 .claude/settings*.json
 .mcp.json
+
+# Ajanin defteri kullaniciya ozeldir; bos sablonu DURUM.ornek.md
+DURUM.md

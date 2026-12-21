@@ -5,6 +5,8 @@ Format: [Keep a Changelog](https://keepachangelog.com). English first, Türkçe 
 ## [Unreleased]
 
 ### Changed
+- `DURUM.md` (the agent's notebook) is no longer tracked, so your entries stay out of `git status`; the empty template is `DURUM.ornek.md`. If you had edited the old tracked file in a clone, back it up before `git pull`.
+- Türkçe: `DURUM.md` (ajanın defteri) artık git'te izlenmiyor; boş şablon `DURUM.ornek.md`. Klonunuzdaki eski dosyayı doldurduysanız `git pull` öncesi yedekleyin.
 - CI: the report-only period is over; a failing check in `.github/workflows/denetim.yml` now fails the run. [read]
 - Türkçe: CI: rapor modu bitti; `.github/workflows/denetim.yml` içindeki bir kontrol kalırsa koşu artık kırmızı olur.
 
